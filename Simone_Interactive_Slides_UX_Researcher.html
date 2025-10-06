@@ -1,0 +1,203 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simone J. A. Santa Cruz — Portfólio (Interactive Slides)</title>
+<style>
+  :root{
+    --bg:#0b1220; --card:#ffffff; --accent:#003366; --accent2:#ff7a1a; --muted:#6b7280;
+    --maxw:1100px; --radius:14px; --pad:28px; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  html,body{height:100%;margin:0;background:linear-gradient(180deg,#071029 0%, #081429 60%);color:var(--card);}
+  .stage{height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .slide{width:100%;max-width:var(--maxw);min-height:66vh;background:#fff;border-radius:12px;color:#072033;box-shadow:0 30px 80px rgba(2,6,23,0.6);padding:var(--pad);display:none;flex-direction:column;overflow:auto}
+  .slide.active{display:flex}
+  header{display:flex;align-items:center;gap:18px}
+  .logo{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#2b6fa6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+  h1{margin:0;color:var(--accent);font-size:22px}
+  h2{margin:6px 0;color:var(--accent2);font-size:16px}
+  p.lead{color:#294553;font-size:14px;line-height:1.5}
+  .row{display:flex;gap:18px;margin-top:14px;align-items:flex-start}
+  .col{flex:1}
+  .badge{display:inline-block;padding:6px 10px;border-radius:8px;background:#eef6ff;color:var(--accent);font-weight:700;margin-bottom:8px;font-size:13px}
+  .phases{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .phase{padding:6px 10px;background:#fff6ed;border-radius:8px;color:#7a3b00;font-weight:700;border:1px solid #ffe6cc;font-size:13px}
+  .meta{font-size:13px;color:var(--muted);margin-top:8px}
+  footer{margin-top:18px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+  .controls{position:fixed;right:24px;bottom:24px;display:flex;gap:8px}
+  .btn{background:var(--accent);color:white;padding:12px 14px;border-radius:10px;text-decoration:none;font-weight:700;cursor:pointer;border:none;box-shadow:0 6px 18px rgba(0,0,0,0.2)}
+  .btn.secondary{background:#ffffff;color:var(--accent);border:1px solid #eef2f6}
+  .small{font-size:13px;color:#475569}
+  .list{margin:8px 0;padding-left:18px;color:#294553}
+  .ctalink{display:inline-block;margin-top:10px;padding:10px 14px;background:var(--accent);color:white;border-radius:8px;text-decoration:none;font-weight:700}
+  @media(max-width:860px){ .row{flex-direction:column} .logo{width:56px;height:56px;font-size:18px} h1{font-size:20px} }
+</style>
+</head>
+<body>
+<main class="stage" role="main" aria-label="Apresentação Simone J A Santa Cruz">
+  <!-- Slide 1: Capa -->
+  <article class="slide active" id="slide-1" aria-labelledby="title-1" role="article">
+    <header>
+      <div class="logo" aria-hidden="true">SJ</div>
+      <div>
+        <h1 id="title-1">Simone Jussara Araújo Santa Cruz</h1>
+        <h2>UX Designer & Researcher — Usabilidade • Acessibilidade • IHC</h2>
+        <div class="meta">Leiria, Portugal • moninhaj@gmail.com • +351 933835539 • <a href="https://www.linkedin.com/in/simone-araujo-santa-cruz-45453b71" target="_blank">LinkedIn</a></div>
+      </div>
+    </header>
+    <div class="row" style="margin-top:18px">
+      <div class="col">
+        <p class="lead">Doutoranda em Design de Mídia Computacionais (Universidade de Coimbra) e Mestre em Ciência da Computação (UFPE). União entre pesquisa, ensino e prática profissional: aplico Design Thinking em todas as fases para criar produtos digitais inclusivos e baseados em evidências.</p>
+        <div style="margin-top:10px">
+          <a class="ctalink" href="mailto:moninhaj@gmail.com">Contact — Let's talk</a>
+        </div>
+      </div>
+      <div style="width:320px" class="col">
+        <div class="badge">Destaques</div>
+        <ul class="list">
+          <li>Testes de usabilidade em sistemas governamentais</li>
+          <li>Ferramenta heurística para jogos (livro publicado)</li>
+          <li>Projetos de acessibilidade digital e inclusão</li>
+        </ul>
+      </div>
+    </div>
+    <footer>
+      <div class="small">Slide 1 • Pressione ← → para navegar</div>
+      <div class="small">Designed for hiring conversations</div>
+    </footer>
+  </article>
+
+  <!-- Slide 2: Experiência -->
+  <article class="slide" id="slide-2" aria-labelledby="title-2" role="article">
+    <header><div class="logo">SJ</div><div><h1 id="title-2">Experiência Relevante</h1><h2>Pesquisas, ensino e aplicação prática</h2></div></header>
+    <div class="row">
+      <div class="col">
+        <p class="badge">Professora — ETEC / Centro Paula Souza (2023–2025)</p>
+        <p class="lead">Pesquisa com usuários e melhorias em plataformas educacionais. Aplicação de testes de usabilidade e acessibilidade que resultaram em +20% de satisfação.</p>
+        <p class="badge">Consultora & Testadora de Usabilidade — Autônoma (2023)</p>
+        <p class="lead">Prototipação em Figma, workshops de Design Thinking e pesquisa com usuários — projeto aumentou base de clientes em +15%.</p>
+      </div>
+      <div class="col">
+        <p class="badge">Gestora de Software — Vale Digital (2014–2020)</p>
+        <p class="lead">Coordenação de projetos ágeis e pesquisas de usabilidade — redução de 25% nos erros de uso e +20% na retenção de clientes.</p>
+        <div class="meta">Habilidades: pesquisa com usuários, facilitação, coordenação de equipes multidisciplinares.</div>
+      </div>
+    </div>
+    <footer><div class="small">Experiência prática que combina com pesquisa acadêmica</div></footer>
+  </article>
+
+  <!-- Slide 3: Projetos & Design Thinking -->
+  <article class="slide" id="slide-3" aria-labelledby="title-3" role="article">
+    <header><div class="logo">SJ</div><div><h1 id="title-3">Projetos Selecionados</h1><h2>Com aplicação completa de Design Thinking</h2></div></header>
+    <div style="margin-top:12px">
+      <h3 style="color:#123d4a;margin:8px 0">Teste de Usabilidade — Ministério da Fazenda (PE)</h3>
+      <p class="lead">Empatia: entrevistas e observação contextual • Definição: mapeamento de dores • Ideação: co-criação com stakeholders • Prototipagem: wireframes e fluxos • Testes: validação com usuários. <span class="meta">Impacto: recomendações práticas para 3 sistemas internos.</span></p>
+
+      <h3 style="color:#123d4a;margin:8px 0">Ferramenta para Avaliação de Jogos Digitais</h3>
+      <p class="lead">Pesquisa com jogadores e designers, prototipagem iterativa e playtests. <span class="meta">Impacto: publicação e adoção acadêmica.</span></p>
+
+      <h3 style="color:#123d4a;margin:8px 0">Plataforma Inclusiva — E-commerce Esportivo</h3>
+      <p class="lead">Coleta de necessidades de usuários com deficiência, design inclusivo e testes de acessibilidade. <span class="meta">Impacto: integração de padrões de acessibilidade no produto.</span></p>
+
+      <div class="phases" aria-hidden="true" style="margin-top:12px">
+        <div class="phase">Empatia</div><div class="phase">Definição</div><div class="phase">Ideação</div><div class="phase">Prototipagem</div><div class="phase">Testes</div>
+      </div>
+    </div>
+    <footer><div class="small">Cada fase utilizada como critério para decisão de design</div></footer>
+  </article>
+
+  <!-- Slide 4: Método e Processo -->
+  <article class="slide" id="slide-4" aria-labelledby="title-4" role="article">
+    <header><div class="logo">SJ</div><div><h1 id="title-4">Método: Como trabalho</h1><h2>Design Thinking + Evidência</h2></div></header>
+    <div style="margin-top:12px">
+      <ol class="list" style="color:#294553">
+        <li><strong>Empatia:</strong> pesquisa contextual, entrevistas, observação e jornada do usuário.</li>
+        <li><strong>Definição:</strong> síntese de insights, definição de problemas e métricas de sucesso.</li>
+        <li><strong>Ideação:</strong> sessões de co-design, brainstorming e priorização de soluções.</li>
+        <li><strong>Prototipagem:</strong> wireframes, protótipos de baixa/alta fidelidade em Figma.</li>
+        <li><strong>Testes:</strong> testes de usabilidade, acessibilidade e métricas de desempenho; iteração contínua.</li>
+      </ol>
+      <p class="meta">Combino métodos qualitativos e quantitativos para tomar decisões de design baseadas em evidências.</p>
+    </div>
+    <footer><div class="small">Processo repetível e centrado no usuário</div></footer>
+  </article>
+
+  <!-- Slide 5: Habilidades & Ferramentas -->
+  <article class="slide" id="slide-5" aria-labelledby="title-5" role="article">
+    <header><div class="logo">SJ</div><div><h1 id="title-5">Habilidades & Ferramentas</h1><h2>Competências aplicadas</h2></div></header>
+    <div style="margin-top:12px">
+      <ul class="list" style="color:#294553">
+        <li><strong>UX Research:</strong> entrevistas, testes de usabilidade, análise heurística, personas, jornadas.</li>
+        <li><strong>UX Design:</strong> Figma, wireframes, protótipos, fluxos de interação.</li>
+        <li><strong>Acessibilidade:</strong> WCAG, testes com usuários com deficiência, design inclusivo.</li>
+        <li><strong>Métodos:</strong> Design Thinking, co-design, workshops, Sprints.</li>
+        <li><strong>Ferramentas:</strong> Figma, Miro, Gamma, Trello, GitHub.</li>
+      </ul>
+    </div>
+    <footer><div class="small">Pronta para aplicar em produtos digitais com impacto</div></footer>
+  </article>
+
+  <!-- Slide 6: Publicações & Ensino -->
+  <article class="slide" id="slide-6" aria-labelledby="title-6" role="article">
+    <header><div class="logo">SJ</div><div><h1 id="title-6">Publicações & Ensino</h1><h2>Produção acadêmica aplicada</h2></div></header>
+    <div style="margin-top:12px">
+      <p class="lead"><strong>Livro:</strong> Ferramenta Computacional para Avaliação Heurística de Jogos Digitais (2015).</p>
+      <p class="lead">Palestras, orientação de trabalhos e ensino na área de usabilidade, IHC e acessibilidade digital.</p>
+      <div class="meta">Integração entre pesquisa e prática para formar profissionais e transformar projetos.</div>
+    </div>
+    <footer><div class="small">Valorizo transferência de conhecimento e formação de equipes</div></footer>
+  </article>
+
+  <!-- Slide 7: Diferenciais & CTA -->
+  <article class="slide" id="slide-7" aria-labelledby="title-7" role="article">
+    <header><div class="logo">SJ</div><div><h1 id="title-7">Meus Diferenciais</h1><h2>O que trago para a equipe</h2></div></header>
+    <div style="margin-top:12px">
+      <ul class="list" style="color:#294553">
+        <li>Integração entre pesquisa acadêmica e prática de mercado</li>
+        <li>Especialização em usabilidade e acessibilidade digital</li>
+        <li>Experiência internacional (Brasil + Portugal)</li>
+        <li>Habilidade em ensino e facilitação de workshops</li>
+      </ul>
+      <div style="margin-top:18px">
+        <a class="ctalink" href="mailto:moninhaj@gmail.com">Vamos conversar — Contact</a>
+      </div>
+    </div>
+    <footer><div class="small">Obrigado — Estou disponível para vagas e consultorias</div></footer>
+  </article>
+
+  <!-- Navigation controls -->
+  <div class="controls" role="navigation" aria-label="Controles dos slides">
+    <button class="btn" id="prev" aria-label="Slide anterior">← Prev</button>
+    <button class="btn" id="next" aria-label="Próximo slide">Next →</button>
+  </div>
+</main>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let idx = 0;
+  function show(i){
+    slides.forEach(s=>s.classList.remove('active'));
+    slides[i].classList.add('active');
+    // update URL hash without scrolling
+    history.replaceState(null,null,'#' + (i+1));
+  }
+  document.getElementById('next').addEventListener('click',()=>{ idx = (idx+1) % slides.length; show(idx); });
+  document.getElementById('prev').addEventListener('click',()=>{ idx = (idx-1 + slides.length) % slides.length; show(idx); });
+  document.addEventListener('keydown', (e)=>{
+    if(e.key === 'ArrowRight') { idx = (idx+1) % slides.length; show(idx); }
+    if(e.key === 'ArrowLeft') { idx = (idx-1 + slides.length) % slides.length; show(idx); }
+    if(e.key === 'Home') { idx = 0; show(idx); }
+    if(e.key === 'End') { idx = slides.length - 1; show(idx); }
+  });
+  // On load, check hash
+  (function(){
+    const h = window.location.hash.replace('#','');
+    const n = parseInt(h,10);
+    if(n && n>0 && n<=slides.length) idx = n-1;
+    show(idx);
+  })();
+</script>
+</body>
+</html>

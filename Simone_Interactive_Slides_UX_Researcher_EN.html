@@ -1,0 +1,201 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simone J. A. Santa Cruz — Portfolio (Interactive Slides)</title>
+<style>
+  :root{
+    --bg:#0b1220; --card:#ffffff; --accent:#003366; --accent2:#ff7a1a; --muted:#6b7280;
+    --maxw:1100px; --radius:14px; --pad:28px; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  html,body{height:100%;margin:0;background:linear-gradient(180deg,#071029 0%, #081429 60%);color:var(--card);}
+  .stage{height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .slide{width:100%;max-width:var(--maxw);min-height:66vh;background:#fff;border-radius:12px;color:#072033;box-shadow:0 30px 80px rgba(2,6,23,0.6);padding:var(--pad);display:none;flex-direction:column;overflow:auto}
+  .slide.active{display:flex}
+  header{display:flex;align-items:center;gap:18px}
+  .logo{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#2b6fa6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+  h1{margin:0;color:var(--accent);font-size:22px}
+  h2{margin:6px 0;color:var(--accent2);font-size:16px}
+  p.lead{color:#294553;font-size:14px;line-height:1.5}
+  .row{display:flex;gap:18px;margin-top:14px;align-items:flex-start}
+  .col{flex:1}
+  .badge{display:inline-block;padding:6px 10px;border-radius:8px;background:#eef6ff;color:var(--accent);font-weight:700;margin-bottom:8px;font-size:13px}
+  .phases{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .phase{padding:6px 10px;background:#fff6ed;border-radius:8px;color:#7a3b00;font-weight:700;border:1px solid #ffe6cc;font-size:13px}
+  .meta{font-size:13px;color:var(--muted);margin-top:8px}
+  footer{margin-top:18px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+  .controls{position:fixed;right:24px;bottom:24px;display:flex;gap:8px}
+  .btn{background:var(--accent);color:white;padding:12px 14px;border-radius:10px;text-decoration:none;font-weight:700;cursor:pointer;border:none;box-shadow:0 6px 18px rgba(0,0,0,0.2)}
+  .btn.secondary{background:#ffffff;color:var(--accent);border:1px solid #eef2f6}
+  .small{font-size:13px;color:#475569}
+  .list{margin:8px 0;padding-left:18px;color:#294553}
+  .ctalink{display:inline-block;margin-top:10px;padding:10px 14px;background:var(--accent);color:white;border-radius:8px;text-decoration:none;font-weight:700}
+  @media(max-width:860px){ .row{flex-direction:column} .logo{width:56px;height:56px;font-size:18px} h1{font-size:20px} }
+</style>
+</head>
+<body>
+<main class="stage" role="main" aria-label="Simone J A Santa Cruz Portfolio Presentation">
+  <!-- Slide 1: Cover -->
+  <article class="slide active" id="slide-1">
+    <header>
+      <div class="logo" aria-hidden="true">SJ</div>
+      <div>
+        <h1>Simone Jussara Araújo Santa Cruz</h1>
+        <h2>UX Designer & Researcher — Usability • Accessibility • HCI</h2>
+        <div class="meta">Leiria, Portugal • moninhaj@gmail.com • +351 933835539 • <a href="https://www.linkedin.com/in/simone-araujo-santa-cruz-45453b71" target="_blank">LinkedIn</a></div>
+      </div>
+    </header>
+    <div class="row" style="margin-top:18px">
+      <div class="col">
+        <p class="lead">PhD Candidate in Computational Media Design (University of Coimbra) and MSc in Computer Science (UFPE, Brazil). My career bridges research, teaching, and professional practice: I apply Design Thinking across all phases to create inclusive, evidence-based digital products.</p>
+        <div style="margin-top:10px">
+          <a class="ctalink" href="mailto:moninhaj@gmail.com">Contact — Let's talk</a>
+        </div>
+      </div>
+      <div style="width:320px" class="col">
+        <div class="badge">Highlights</div>
+        <ul class="list">
+          <li>Usability testing for government systems</li>
+          <li>Heuristic evaluation tool for games (published book)</li>
+          <li>Projects in digital accessibility and inclusion</li>
+        </ul>
+      </div>
+    </div>
+    <footer>
+      <div class="small">Slide 1 • Press ← → to navigate</div>
+      <div class="small">Designed for hiring conversations</div>
+    </footer>
+  </article>
+
+  <!-- Slide 2: Experience -->
+  <article class="slide" id="slide-2">
+    <header><div class="logo">SJ</div><div><h1>Relevant Experience</h1><h2>Research, teaching and applied practice</h2></div></header>
+    <div class="row">
+      <div class="col">
+        <p class="badge">Professor — ETEC / Centro Paula Souza (2023–2025)</p>
+        <p class="lead">User research and improvements in educational platforms. Usability and accessibility testing led to +20% student satisfaction.</p>
+        <p class="badge">Usability Consultant & Tester — Freelance (2023)</p>
+        <p class="lead">Figma prototyping, Design Thinking workshops, and user research — project increased client base by +15%.</p>
+      </div>
+      <div class="col">
+        <p class="badge">Software Manager — Vale Digital (2014–2020)</p>
+        <p class="lead">Coordinated agile projects and usability research — 25% error reduction and +20% customer retention.</p>
+        <div class="meta">Skills: user research, facilitation, cross-functional team leadership.</div>
+      </div>
+    </div>
+    <footer><div class="small">Practical experience combined with academic research</div></footer>
+  </article>
+
+  <!-- Slide 3: Projects -->
+  <article class="slide" id="slide-3">
+    <header><div class="logo">SJ</div><div><h1>Selected Projects</h1><h2>With full Design Thinking application</h2></div></header>
+    <div style="margin-top:12px">
+      <h3 style="color:#123d4a;margin:8px 0">Usability Testing — Ministry of Finance (Brazil)</h3>
+      <p class="lead">Empathy: interviews and contextual observation • Define: pain point mapping • Ideation: co-creation with stakeholders • Prototyping: wireframes and flows • Testing: user validation. <span class="meta">Impact: practical recommendations for 3 internal systems.</span></p>
+
+      <h3 style="color:#123d4a;margin:8px 0">Heuristic Evaluation Tool for Digital Games</h3>
+      <p class="lead">Research with players and designers, iterative prototyping and playtesting. <span class="meta">Impact: published tool adopted in academic contexts.</span></p>
+
+      <h3 style="color:#123d4a;margin:8px 0">Inclusive Platform — Sports E-commerce</h3>
+      <p class="lead">Gathered requirements from users with disabilities, inclusive design and accessibility testing. <span class="meta">Impact: integration of accessibility standards in e-commerce.</span></p>
+
+      <div class="phases" aria-hidden="true" style="margin-top:12px">
+        <div class="phase">Empathy</div><div class="phase">Define</div><div class="phase">Ideation</div><div class="phase">Prototyping</div><div class="phase">Testing</div>
+      </div>
+    </div>
+    <footer><div class="small">Every phase applied as a design decision-making step</div></footer>
+  </article>
+
+  <!-- Slide 4: Method -->
+  <article class="slide" id="slide-4">
+    <header><div class="logo">SJ</div><div><h1>Method: How I Work</h1><h2>Design Thinking + Evidence</h2></div></header>
+    <div style="margin-top:12px">
+      <ol class="list" style="color:#294553">
+        <li><strong>Empathy:</strong> contextual research, interviews, observation, user journey mapping.</li>
+        <li><strong>Define:</strong> synthesis of insights, problem definition, success metrics.</li>
+        <li><strong>Ideation:</strong> co-design sessions, brainstorming, solution prioritization.</li>
+        <li><strong>Prototyping:</strong> wireframes, low/high fidelity prototypes in Figma.</li>
+        <li><strong>Testing:</strong> usability and accessibility testing, performance metrics, iteration.</li>
+      </ol>
+      <p class="meta">I combine qualitative and quantitative methods to drive evidence-based design decisions.</p>
+    </div>
+    <footer><div class="small">Repeatable, user-centered process</div></footer>
+  </article>
+
+  <!-- Slide 5: Skills -->
+  <article class="slide" id="slide-5">
+    <header><div class="logo">SJ</div><div><h1>Skills & Tools</h1><h2>Applied competencies</h2></div></header>
+    <div style="margin-top:12px">
+      <ul class="list" style="color:#294553">
+        <li><strong>UX Research:</strong> interviews, usability testing, heuristic analysis, personas, journeys.</li>
+        <li><strong>UX Design:</strong> Figma, wireframes, prototypes, interaction flows.</li>
+        <li><strong>Accessibility:</strong> WCAG, testing with users with disabilities, inclusive design.</li>
+        <li><strong>Methods:</strong> Design Thinking, co-design, workshops, sprints.</li>
+        <li><strong>Tools:</strong> Figma, Miro, Gamma, Trello, GitHub.</li>
+      </ul>
+    </div>
+    <footer><div class="small">Ready to apply in impactful digital products</div></footer>
+  </article>
+
+  <!-- Slide 6: Publications -->
+  <article class="slide" id="slide-6">
+    <header><div class="logo">SJ</div><div><h1>Publications & Teaching</h1><h2>Applied academic production</h2></div></header>
+    <div style="margin-top:12px">
+      <p class="lead"><strong>Book:</strong> Computational Tool for Heuristic Evaluation of Digital Games (2015).</p>
+      <p class="lead">Lectures, supervision and teaching in usability, HCI and digital accessibility.</p>
+      <div class="meta">Bridging research and practice to train professionals and transform projects.</div>
+    </div>
+    <footer><div class="small">Knowledge transfer and team development are priorities</div></footer>
+  </article>
+
+  <!-- Slide 7: Differentials -->
+  <article class="slide" id="slide-7">
+    <header><div class="logo">SJ</div><div><h1>My Differentials</h1><h2>What I bring to the team</h2></div></header>
+    <div style="margin-top:12px">
+      <ul class="list" style="color:#294553">
+        <li>Integration of academic research and market practice</li>
+        <li>Expertise in usability and digital accessibility</li>
+        <li>International experience (Brazil + Portugal)</li>
+        <li>Strong teaching and workshop facilitation skills</li>
+      </ul>
+      <div style="margin-top:18px">
+        <a class="ctalink" href="mailto:moninhaj@gmail.com">Let's talk — Contact</a>
+      </div>
+    </div>
+    <footer><div class="small">Thank you — Available for opportunities and consulting</div></footer>
+  </article>
+
+  <!-- Navigation controls -->
+  <div class="controls" role="navigation" aria-label="Slide controls">
+    <button class="btn" id="prev">← Prev</button>
+    <button class="btn" id="next">Next →</button>
+  </div>
+</main>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let idx = 0;
+  function show(i){
+    slides.forEach(s=>s.classList.remove('active'));
+    slides[i].classList.add('active');
+    history.replaceState(null,null,'#' + (i+1));
+  }
+  document.getElementById('next').addEventListener('click',()=>{ idx = (idx+1) % slides.length; show(idx); });
+  document.getElementById('prev').addEventListener('click',()=>{ idx = (idx-1 + slides.length) % slides.length; show(idx); });
+  document.addEventListener('keydown', (e)=>{
+    if(e.key === 'ArrowRight') { idx = (idx+1) % slides.length; show(idx); }
+    if(e.key === 'ArrowLeft') { idx = (idx-1 + slides.length) % slides.length; show(idx); }
+    if(e.key === 'Home') { idx = 0; show(idx); }
+    if(e.key === 'End') { idx = slides.length - 1; show(idx); }
+  });
+  (function(){
+    const h = window.location.hash.replace('#','');
+    const n = parseInt(h,10);
+    if(n && n>0 && n<=slides.length) idx = n-1;
+    show(idx);
+  })();
+</script>
+</body>
+</html>
